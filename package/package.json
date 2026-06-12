@@ -1,0 +1,20 @@
+{
+  "name": "dynasty-dealer-values",
+  "version": "1.0.0",
+  "description": "Tiny zero-dependency client for the free Dynasty Dealer values API — dynasty fantasy football player and draft pick values computed from 672,000+ real Sleeper trades. No API key required.",
+  "keywords": ["fantasy-football", "dynasty", "sleeper", "nfl", "trade-values", "trade-calculator", "fantasy"],
+  "homepage": "https://www.dynastydealer.com/blog/dynasty-trade-calculator-api-developer-integration-2025",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/elliotpollaro/dynasty-dealer-api-examples.git",
+    "directory": "package"
+  },
+  "bugs": "https://github.com/elliotpollaro/dynasty-dealer-api-examples/issues",
+  "license": "MIT",
+  "author": "Elliot Pollaro (https://www.dynastydealer.com/about)",
+  "type": "module",
+  "main": "index.js",
+  "exports": "./index.js",
+  "files": ["index.js", "README.md"],
+  "engines": { "node": ">=18" }
+}
