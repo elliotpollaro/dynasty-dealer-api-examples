@@ -8,6 +8,12 @@ Working examples for the [Dynasty Dealer](https://www.dynastydealer.com) public 
 
 ## Quick start
 
+Prefer a package? The official zero-dep client is on npm — [`dynasty-dealer-values`](https://www.npmjs.com/package/dynasty-dealer-values) ([source](package/)):
+
+```bash
+npm install dynasty-dealer-values
+```
+
 ```bash
 curl https://www.dynastydealer.com/api/player-values
 ```
